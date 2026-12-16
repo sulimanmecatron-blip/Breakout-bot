@@ -36,7 +36,10 @@ LAST_M15_FETCH = {}
 LAST_API_CALL_TS = 0.0
 
 app = Flask(__name__)
-
+@app.route("/")
+def home():
+    return "Breakout Bot is Alive!", 200
+    
 @app.route("/health")
 def health_check():
     return "OK", 200
