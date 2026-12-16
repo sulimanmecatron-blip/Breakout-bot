@@ -1,0 +1,7 @@
+flask
+pytz
+requests
+numpy
+pandas
+gunicorn
+psycopg2-binary
