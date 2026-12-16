@@ -45,7 +45,7 @@ def health_check():
     return "OK", 200
 
 @app.route("/")
-def home():
+def rout_index():
     return "Breakout Bot Active", 200
 
 class DBConnection:
