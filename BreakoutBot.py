@@ -446,6 +446,9 @@ def run_breakout_live():
 
 bot_thread = threading.Thread(target=run_breakout_live, daemon=True)
 bot_thread.start()
+@app.route("/ping")
+def ping_alive():
+    return "OK", 200
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 10000))
